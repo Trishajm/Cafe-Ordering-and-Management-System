@@ -34,7 +34,6 @@ A full-stack web-based Cafe Management System designed to streamline cafe operat
 ## 📁 Project Structure
 
 Cafe-Management-System/ │ ├── cafe-frontend/     # React frontend
-
                           ├── cafe-backend/      # Spring Boot backend
 
 ---
@@ -83,6 +82,8 @@ This system improves operational efficiency, reduces manual errors, and enhances
 ![Image Alt](https://github.com/Trishajm/Cafe-Management-System/blob/1ef8d8d861480a1e724e211949b2e8d36dd35188/Screenshot%202026-03-02%20210540.png)
 
 ![Image Alt](https://github.com/Trishajm/Cafe-Management-System/blob/d35878b00307661ddd4794450d4a49081e50412c/Screenshot%202026-02-15%20230032.png)
+
+![Image Alt](https://github.com/Trishajm/Cafe-Management-System/blob/c3ed7a3f48755382260d26a656952292e2b0c7df/Screenshot%202026-03-14%20192346.png)
 
 ---
 
