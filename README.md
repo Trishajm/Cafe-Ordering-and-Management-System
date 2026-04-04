@@ -34,6 +34,7 @@ A full-stack web-based Cafe Management System designed to streamline cafe operat
 ## 📁 Project Structure
 
 Cafe-Management-System/ │ ├── cafe-frontend/     # React frontend
+
                           ├── cafe-backend/      # Spring Boot backend
 
 ---
@@ -68,6 +69,12 @@ Cafe-Management-System/ │ ├── cafe-frontend/     # React frontend
 - Order lifecycle (Customer → Chef → Waiter)
 - Payment and receipt generation
 - Admin approval system
+
+---
+
+## 🎯 Impact
+
+This system improves operational efficiency, reduces manual errors, and enhances customer experience by automating cafe operations such as ordering, billing, and real-time tracking.
 
 ---
 
