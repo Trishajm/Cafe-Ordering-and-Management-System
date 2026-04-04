@@ -82,6 +82,7 @@ This system improves operational efficiency, reduces manual errors, and enhances
 
 ![Image Alt](https://github.com/Trishajm/Cafe-Management-System/blob/1ef8d8d861480a1e724e211949b2e8d36dd35188/Screenshot%202026-03-02%20210540.png)
 
+![Image Alt](https://github.com/Trishajm/Cafe-Management-System/blob/d35878b00307661ddd4794450d4a49081e50412c/Screenshot%202026-02-15%20230032.png)
 
 ---
 
