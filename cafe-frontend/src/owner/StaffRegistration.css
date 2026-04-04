@@ -1,0 +1,146 @@
+.staff-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background: #f4f6fb;
+  min-height: 100vh;
+}
+
+.staff-card {
+  width: 900px;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.staff-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #3d3c44;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.step {
+  font-size: 13px;
+  text-align: center;
+  flex: 1;
+  color: #6b7280;
+}
+
+.step.active {
+  color: #3f3e49;
+  font-weight: 600;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 30px;
+  row-gap: 18px;
+  margin-top: 10px;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  max-width: 380px;
+}
+
+.section-title {
+  margin: 25px 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.button-row {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-primary {
+  background: #3a3a42;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: #10b981;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.academic-block{
+margin-bottom:20px;
+}
+
+.delete-btn{
+background:#ff4d4f;
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:6px;
+cursor:pointer;
+margin-top:8px;
+}
+
+.delete-btn:hover{
+background:#d9363e;
+}
+.checkbox-row{
+display:flex;
+align-items:center;
+gap:8px;
+margin-top:10px;
+}
+
+.checkbox-small{
+width:16px;
+height:16px;
+cursor:pointer;
+}
+
+.checkbox-label{
+font-size:14px;
+color:#333;
+}

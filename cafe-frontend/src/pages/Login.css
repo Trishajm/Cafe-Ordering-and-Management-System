@@ -1,0 +1,95 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("https://wallpaperaccess.com/full/373982.jpg"); /* SAME as signup */
+  background-size: cover;
+  background-position: center;
+}
+
+.login-card {
+  display: flex;
+  width: 900px;
+  height: 520px;
+  background: #ffffffee;
+  border-radius: 18px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.login-image {
+  width: 40%;
+  background-image: url("https://www.creativefabrica.com/wp-content/uploads/2024/04/03/Coffee-HD-image-Ai-Generated-Graphics-94748175-1.jpg"); /* SAME image style */
+  background-size: cover;
+  background-position: center;
+}
+
+.login-form {
+  width: 60%;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form h1 {
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  margin-bottom: 28px;
+  color: #555;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.field label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.field input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-actions {
+  text-align: right;
+  margin-bottom: 26px;
+}
+
+.forgot {
+  font-size: 14px;
+  color: #b8743a;
+  cursor: pointer;
+}
+
+.login-btn {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #c6894a;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signup-link {
+  margin-top: 18px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signup-link span {
+  color: #b8743a;
+  cursor: pointer;
+  font-weight: 600;
+}
+.signup-link span:hover{
+  text-decoration:underline;
+}

@@ -1,0 +1,106 @@
+/* Navbar container */
+.navbar {
+  height: 70px;
+  width: 100%;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ff7a18;
+}
+
+/* Middle links */
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-links li {
+  cursor: pointer;
+  font-size: 15px;
+  color: #444;
+  transition: color 0.3s ease;
+}
+
+.navbar-links li:hover {
+  color: #ff7a18;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  margin: 0 15px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff7a18;
+  border-bottom: 2px solid #ff7a18;
+}
+
+.nav-links a.active {
+  color: #ff7a18;
+  border-bottom: 2px solid #ff7a18;
+}
+
+/* Right side buttons */
+.navbar-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-login {
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: #444;
+  font-weight: 600;
+}
+
+.nav-login:hover {
+  color: #ff7a18;
+}
+
+.nav-signup {
+  background-color: #ff7a18;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.nav-signup:hover {
+  background-color: #e5670f;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}

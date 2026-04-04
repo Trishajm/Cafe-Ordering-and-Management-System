@@ -1,0 +1,143 @@
+/* Payment Popup Background */
+.payment-modal{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(6px);
+
+  z-index: 1000;
+}
+
+/* Popup Box */
+.payment-card{
+  background: white;
+  padding: 30px;
+  width: 380px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+  animation: popup 0.25s ease;
+}
+
+/* Popup Animation */
+@keyframes popup{
+  from{
+    transform: scale(0.9);
+    opacity:0;
+  }
+  to{
+    transform: scale(1);
+    opacity:1;
+  }
+}
+
+.payment-card h3{
+  margin-bottom: 15px;
+  text-align:center;
+}
+
+.amount{
+  font-size:26px;
+  font-weight:bold;
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.payment-card label{
+  display:block;
+  margin:10px 0;
+  font-size:16px;
+}
+
+.payment-buttons{
+  display:flex;
+  justify-content:space-between;
+  margin-top:20px;
+}
+
+.payment-buttons button{
+  padding:10px 16px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.payment-buttons button:first-child{
+  background:#ddd;
+}
+
+.payment-buttons button:last-child{
+  background:#2563eb;
+  color:white;
+}
+
+.checkout-page{
+  display:flex;
+  flex-direction:column;   /* THIS FIXES IT */
+  align-items:center;
+  padding-top:60px;
+  min-height:100vh;
+}
+.checkout-card{
+  background:white;
+  padding:40px;
+  width:500px;
+
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.1);
+
+  margin-top:30px;   /* ADD THIS LINE */
+}
+.checkout-page h2{
+  margin-bottom:10px;
+}
+.summary-row{
+  display:flex;
+  justify-content:space-between;
+  margin:12px 0;
+  font-size:16px;
+}
+.summary-total{
+  border-top:1px solid #eee;
+  margin-top:20px;
+  padding-top:15px;
+  font-size:20px;
+  font-weight:bold;
+}
+.checkout-buttons{
+  margin-top:25px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+}
+.payment-btn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:12px 22px;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.payment-btn:hover{
+  background:#1e4fd1;
+}
+.checkout-card{
+  transition: transform 0.2s ease;
+}
+
+.checkout-card:hover{
+  transform: translateY(-3px);
+}

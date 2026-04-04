@@ -1,0 +1,93 @@
+.cafe-layout {
+  display: flex;
+  min-height:100vh;
+}
+
+/* Sidebar */
+.cafe-sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 25px 20px;
+  background: #111827; /* dark SaaS */
+  color: white;
+}
+
+/* Brand */
+.cafe-brand {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin: 20px 0;
+}
+
+/* Nav Items */
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  text-decoration: none;
+  color: #9ca3af;
+
+  padding: 12px 14px;
+  border-radius: 8px;
+
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.nav-item:hover {
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+/* Active */
+.nav-item.active {
+  background: #2563eb;
+  color: white;
+  font-weight: 500;
+}
+
+.icon {
+  font-size: 14px;
+}
+
+/* Back button */
+.back-btn {
+  margin-top: auto;
+  background: rgba(255,255,255,0.08);
+  border: none;
+  padding: 12px 14px;
+  border-radius: 8px;
+  color: #9ca3af;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* Content */
+.cafe-content {
+  margin-left: 240px;
+  padding: 0px;
+  flex: 1;
+  background: #f8fafc;
+  min-height: 100vh;
+}

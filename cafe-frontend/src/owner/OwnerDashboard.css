@@ -1,0 +1,136 @@
+/* ================= ROOT ================= */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  width:100%;
+  margin:0;
+  padding:0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fa;
+  overflow:hidden;
+}
+
+/* ================= SIDEBAR ================= */
+/* ================= SIDEBAR CLEAN ================= */
+.sidebar {
+  position: fixed;     /* locks sidebar to left */
+  left: 0;
+  top: 0;
+  min-height: 100vh;
+  background: #111827;
+  color: white;
+  transition: width 0.3s ease;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+}
+
+.sidebar.open {
+  width: 240px;
+}
+
+.sidebar.closed {
+  width: 75px;
+}
+
+.menu-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: transparent;
+  border: none;
+  color: #d1d5db;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.menu-btn:hover {
+  background: #1f2937;
+  color: white;
+}
+
+/* ✅ THIS CONTROLS CLICK COLOR */
+.menu-btn.active {
+  background: #44474e;   /* blue like admin */
+  color: white;
+  font-weight: 500;
+}
+
+/* Logout button */
+.menu-btn.logout {
+  margin-top: auto;
+  background: #1f2937;
+}
+
+.menu-btn.logout:hover {
+  background: #dc2626;
+}
+
+/* ================= MAIN CONTENT ================= */
+.main-content {
+  margin-left:240px;
+  flex: 1;
+  padding: 40px;
+  width:calc(100%-240px);
+  min-height:100vh;
+  
+}
+
+.page-title {
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* ================= STATS ================= */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.stat-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card h4 {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+
+.menu-btn.active {
+  background: #85888d !important;
+  color: white !important;
+}
+
+.menu-btn.logout {
+  background: #67717e !important;
+}
+.toggle-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  align-self: flex-start;   /* THIS FIXES POSITION */
+}

@@ -1,0 +1,377 @@
+.tables-page {
+  padding: 30px;
+  margin-left:140px;
+}
+
+/* HEADER */
+.tables-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* SUMMARY */
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: white;
+  padding: 20px;
+  width: 180px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.summary-card h3 {
+  font-size: 28px;
+}
+
+.summary-card.green { border-left: 5px solid #4caf50; }
+.summary-card.red { border-left: 5px solid #f44336; }
+.summary-card.gold { border-left: 5px solid #c8a27a; }
+
+/* TABLE GRID */
+.table-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.table-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+.table-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.table-card .status {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* STATUS COLORS */
+
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.available .status {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.booked .status {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.occupied .status {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.reserved .status {
+  background: #fff8e1;
+  color: #ef6c00;
+}
+
+/* BUTTONS */
+.primary-btn {
+  background: #6f4e37;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-card {
+  background: white;
+  padding: 30px;
+  width: 420px;
+  border-radius: 16px;
+}
+
+.modal-card input,
+.modal-card select,
+.modal-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 20px;
+}
+.delete-btn {
+  margin-top: 10px;
+  background: #d9534f;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.delete-btn:hover {
+  background: #c9302c;
+}
+
+.tables-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+.tables-page {
+  padding: 30px;
+  padding-top: 20px;
+}
+/* ACTION ICONS */
+.table-actions {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  gap: 10px;
+}
+
+.icon-btn {
+  background: #f4f4f4;
+  border: none;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+.icon-btn.edit {
+  color: #444148;
+}
+
+.icon-btn.delete {
+  color: #c9302c;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+  background: #eaeaea;
+}
+
+/* CARD HOVER EFFECT */
+.table-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.table-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+.image-slider {
+  position: relative;
+}
+
+.table-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+.arrow.left {
+  left: 8px;
+}
+
+.arrow.right {
+  right: 8px;
+}
+
+.table-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  background: white;
+  border: none;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+}
+
+/* IMAGE BOX */
+.table-img-box {
+  position: relative;
+  width: 100%;
+  height: 180px;              /* FIXED HEIGHT */
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+/* IMAGE */
+.table-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          /* VERY IMPORTANT */
+  border-radius: 12px;
+}
+
+/* ARROWS */
+.img-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  border: none;
+  color: white;
+  padding: 6px 8px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.img-nav.left {
+  left: 8px;
+}
+
+.img-nav.right {
+  right: 8px;
+}
+/* IMAGE CONTAINER */
+.image-slider {
+  width: 100%;
+  height: 180px;        /* fixed height */
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+/* IMAGE */
+.image-slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;    /* keeps image proportional */
+  border-radius: 12px;
+}
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.arrow.left {
+  left: 8px;
+}
+
+.arrow.right {
+  right: 8px;
+}
+
+.arrow:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+.preview-images {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.preview-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+.preview-box {
+  position: relative;
+}
+
+.remove-img {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 12px;
+  cursor: pointer;
+}

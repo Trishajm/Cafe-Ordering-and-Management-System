@@ -1,0 +1,144 @@
+.mycafesPage{
+  padding:30px;
+  max-width:1100px;
+}
+
+.pageTitle{
+  font-size:24px;
+  font-weight:600;
+  margin-bottom:30px;
+}
+
+
+/* GRID */
+
+.cafesGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:30px;
+}
+
+
+
+/* CARD */
+
+.cafeCard{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  transition:0.2s;
+}
+
+.cafeCard:hover{
+  transform:translateY(-4px);
+}
+
+
+
+/* IMAGE */
+
+.imageWrapper{
+  position:relative;
+}
+
+.imageWrapper img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+
+
+/* IMAGE UPLOAD BUTTON */
+
+.uploadIcon{
+  position:absolute;
+  top:12px;
+  right:12px;
+  background:white;
+  padding:6px;
+  border-radius:50%;
+  cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+
+
+/* DETAILS */
+
+.cafeDetails{
+  padding:18px;
+}
+
+.cafeDetails h3{
+  margin:0;
+  font-size:17px;
+  font-weight:600;
+}
+
+.cafeDetails p{
+  margin:4px 0;
+  font-size:13px;
+  color:#6b7280;
+}
+
+.timing{
+  display:block;
+  margin-top:6px;
+  font-size:13px;
+  color:#374151;
+}
+
+
+
+/* ACTION BUTTONS */
+
+.actions{
+  margin-top:15px;
+  display:flex;
+  gap:10px;
+}
+
+.actions button{
+  width:36px;
+  height:36px;
+  border:none;
+  border-radius:8px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+}
+
+
+
+.view{
+  background:#2563eb;
+  color:white;
+}
+
+.edit{
+  background:#e5e7eb;
+}
+
+.delete{
+  background:#ef4444;
+  color:white;
+}
+
+
+
+/* EMPTY */
+
+.emptyState{
+  text-align:center;
+  padding:40px;
+  color:#6b7280;
+}
+
+
+
+.loading{
+  padding:40px;
+}
