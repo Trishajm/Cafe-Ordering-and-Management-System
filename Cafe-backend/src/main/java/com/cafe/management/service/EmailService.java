@@ -15,7 +15,7 @@ public class EmailService {
 
         System.out.println("Sending email to: "+ toEmail);
         SimpleMailMessage message = new SimpleMailMessage();
-        message.setFrom("trisha2005a@gmail.com");
+        message.setFrom("");
         message.setTo(toEmail);
         message.setSubject("Cafe Management - Account Approved");
         message.setText(
